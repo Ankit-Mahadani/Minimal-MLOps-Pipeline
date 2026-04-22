@@ -1,0 +1,7 @@
+2026-04-22 16:26:58,377 - INFO - Job start timestamp: 2026-04-22 10:56:58
+2026-04-22 16:26:58,377 - INFO - Config loaded and validated: seed=42, window=5, version=v1
+2026-04-22 16:26:58,392 - INFO - Rows loaded: 10000
+2026-04-22 16:26:58,392 - INFO - Computing rolling mean and generating signal...
+2026-04-22 16:26:58,395 - INFO - Processing steps completed successfully.
+2026-04-22 16:26:58,395 - INFO - Metrics summary: rows_processed=10000, signal_rate=0.4989, latency_ms=19
+2026-04-22 16:26:58,395 - INFO - Job end + status: success
